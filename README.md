@@ -31,7 +31,21 @@ ayesha-faiq-engagement/
 
 ## Guest notes
 
-Guest notes are submitted through FormSubmit to Ayesha, with Faiq copied. On the first submission, FormSubmit may ask the recipients to confirm the email address before delivering notes.
+Guest notes are sent by the Vercel function in `api/note.js`, which emails each note to
+ayeshasalman899@gmail.com and faiqahmed@gmail.com through a Gmail account.
+
+One-time setup:
+
+1. Pick a Gmail account to send from (any account works; the notes come *from* it).
+2. Turn on 2-Step Verification for that account, then create an App Password at
+   https://myaccount.google.com/apppasswords.
+3. In Vercel → Project → Settings → Environment Variables, add:
+   - `GMAIL_USER` = that Gmail address
+   - `GMAIL_APP_PASSWORD` = the 16-character app password (no spaces)
+4. Redeploy.
+
+If sending ever fails, the page offers the guest a "send from your email app" link instead.
+To test locally with the function, use `npx vercel dev` (with the same env vars in `.env.local`).
 
 ## Test locally
 

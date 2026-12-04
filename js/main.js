@@ -116,6 +116,23 @@ pr.addEventListener('click',e=>{const c=e.target.closest('.fc');if(!c)return;con
 
 /* ---------- Sweet note ---------- */
 function body(){const n=$('nName').value.trim(),t=$('nText').value.trim();return t+(n?`\n\n\u2014 ${n}`:'')}
+const TO='ayeshasalman899@gmail.com,faiqahmed@gmail.com';
+$('noteForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const msg=$('noteMsg'),btn=$('sendBtn'),name=$('nName').value.trim(),text=$('nText').value.trim();
+  if(!text){msg.textContent='Write a little something first \u2014 even one line makes their day.';$('nText').focus();return}
+  btn.disabled=true;btn.textContent='Sending\u2026';
+  try{
+    const r=await fetch('/api/note',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,message:text,website:$('nWeb').value})});
+    if(!r.ok)throw 0;
+    msg.textContent='Sent! Ayesha & Faiq will love it \u2665';$('nText').value='';btn.textContent='Sent';
+    burst(innerWidth/2,innerHeight*.6,60);
+  }catch(_){
+    btn.disabled=false;btn.textContent='Send note';
+    const href=`mailto:${TO}?subject=${encodeURIComponent('A sweet note for Ayesha & Faiq'+(name?' from '+name:''))}&body=${encodeURIComponent(body())}`;
+    msg.innerHTML=`Hmm, that didn\u2019t go through. <a href="${href}">Send it from your email app instead</a>.`;
+  }
+});
 $('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(body());$('noteMsg').textContent='Copied!'}catch(_){$('noteMsg').textContent='Couldn\u2019t copy here \u2014 please select and copy your note.'}});
 
 /* ---------- Music ---------- */

@@ -180,13 +180,12 @@
   <div class="wrap" style="position:relative;z-index:1">
     <h2>Leave a sweet note</h2>
     <p class="lede">A dua, a wish, a memory. Ayesha &amp; Faiq will read every word.</p>
-    <form class="note" id="noteForm" action="https://formsubmit.co/ayeshasalman899@gmail.com" method="POST">
-      <input type="hidden" name="_cc" value="faiqahmed@gmail.com">
-      <input type="hidden" name="_subject" value="A sweet note for Ayesha &amp; Faiq">
-      <label>Your name<input type="text" id="nName" name="name" autocomplete="name" placeholder="e.g. Sara Khan"></label>
-      <label>Your note<textarea id="nText" name="message" placeholder="Mubarak ho! Wishing you both a lifetime of…" required></textarea></label>
-      <div class="acts"><button type="submit" class="btn">Send note</button><button type="button" class="btn ghost" id="copyBtn">Copy my note</button></div>
-      <p class="fine" id="noteMsg">Your note will be emailed to Ayesha and Faiq. FormSubmit may request a one-time recipient confirmation for the first note.</p>
+    <form class="note" id="noteForm" action="/api/note" method="POST">
+      <input type="text" name="website" id="nWeb" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <label>Your name<input type="text" id="nName" name="name" autocomplete="name" maxlength="100" placeholder="e.g. Sara Khan"></label>
+      <label>Your note<textarea id="nText" name="message" maxlength="5000" placeholder="Mubarak ho! Wishing you both a lifetime of…" required></textarea></label>
+      <div class="acts"><button type="submit" class="btn" id="sendBtn">Send note</button><button type="button" class="btn ghost" id="copyBtn">Copy my note</button></div>
+      <p class="fine" id="noteMsg" aria-live="polite">Your note will be emailed straight to Ayesha and Faiq.</p>
     </form>
   </div>
 </section>

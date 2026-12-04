@@ -1,0 +1,7 @@
+{
+  "name": "ayesha-faiq-engagement",
+  "private": true,
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
