@@ -1,0 +1,6 @@
+Put your song file in this folder, named exactly:
+
+    man-ki-lagan.mp3
+
+The music button only appears once this file is present.
+To use a different file name, change the <audio src="..."> line in index.html.

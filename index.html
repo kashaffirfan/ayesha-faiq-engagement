@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayesha &amp; Faiq — Engagement</title>
+<meta name="description" content="Ayesha Salman & Faiq Ahmed are getting engaged — Friday, 25 December 2026. Tap to open your invitation.">
+<meta property="og:title" content="Ayesha & Faiq — Engagement Invitation">
+<meta property="og:description" content="You're invited! Tap to open.">
+<meta name="theme-color" content="#c9b5e8">
+<link rel="icon" type="image/webp" href="assets/images/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="leaf" d="M0 0C5-6 13-6 18 0C13 6 5 6 0 0Z"/>
+    <symbol id="sprig" viewBox="0 0 60 130">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M30 128C24 100 38 78 30 52S27 22 31 14"/>
+        <path d="M30 100c-6-4-10-12-10-18M31 70c7-3 11-10 12-17"/>
+      </g>
+      <g fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width=".9">
+        <use href="#leaf" transform="translate(29 112) rotate(-150)"/>
+        <use href="#leaf" transform="translate(31 92) rotate(-25)"/>
+        <use href="#leaf" transform="translate(30 76) rotate(-160)"/>
+        <use href="#leaf" transform="translate(31 58) rotate(-30)"/>
+        <use href="#leaf" transform="translate(20 84) rotate(-110) scale(.7)"/>
+        <use href="#leaf" transform="translate(43 54) rotate(-70) scale(.7)"/>
+      </g>
+      <g fill="none" stroke="currentColor" stroke-width="1">
+        <circle cx="31" cy="12" r="9" fill="currentColor" fill-opacity=".14"/>
+        <path d="M31 12c2-1 3 1 2 3s-5 1-5-2 3-5 6-4 5 5 3 8-8 4-10 0"/>
+      </g>
+    </symbol>
+    <symbol id="petal" viewBox="0 0 20 24"><path d="M10 0C17 6 20 14 10 24C0 14 3 6 10 0Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 22"><path d="M12 21S1 14 1 7a5.5 5.5 0 0 1 11-1 5.5 5.5 0 0 1 11 1c0 7-11 14-11 14Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ ENVELOPE INTRO ============ -->
+<section id="intro" aria-label="Invitation envelope">
+  <img class="bg-lily" src="assets/images/lily3.webp" alt="" style="right:-8%;top:-4%;transform:rotate(160deg)">
+  <img class="bg-lily" src="assets/images/lily2.webp" alt="" style="left:-10%;bottom:-2%;transform:rotate(20deg)">
+  <p class="hint">Psst… this one's for you.<small>Tap the seal to untie the bow</small></p>
+  <div class="env" id="env">
+    <div class="e-back"></div>
+    <div class="letter"><div class="script">You're invited!</div><p>Ayesha &amp; Faiq</p></div>
+    <div class="fl"></div><div class="fr"></div><div class="fb"></div>
+    <svg class="deco" viewBox="0 0 300 440" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="#b39ad9" stroke-opacity=".6" stroke-width="1"><path d="M0 0L150 229L0 440M300 0L150 229L300 440M0 440L150 216L300 440"/></g>
+      <use href="#sprig" x="10" y="300" width="48" height="104"/>
+      <use href="#sprig" x="-290" y="300" width="48" height="104" transform="scale(-1 1) translate(-6 0)"/>
+    </svg>
+    <div class="ft"></div>
+    <div class="rib"><i class="rl"></i><i class="rr"></i></div>
+    <svg class="bow" viewBox="0 0 200 170" aria-hidden="true">
+      <defs><linearGradient id="satin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ddfb"/><stop offset=".45" stop-color="#b394e0"/><stop offset=".7" stop-color="#d9c7f4"/><stop offset="1" stop-color="#9f7ed2"/></linearGradient></defs>
+      <path fill="url(#satin)" d="M94 66 72 164l13-9 9 13 11-100Z"/>
+      <path fill="url(#satin)" d="M106 66l22 98-13-9-9 13-11-100Z"/>
+      <path fill="url(#satin)" d="M100 60C70 22 8 18 14 56s62 30 86 4Z"/>
+      <path fill="url(#satin)" d="M100 60c30-38 92-42 86-4s-62 30-86 4Z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".6" d="M30 48c20-6 44 2 62 10M170 48c-20-6-44 2-62 10"/>
+    </svg>
+    <img class="lily ly1" src="assets/images/lily1.webp" alt="">
+    <img class="lily ly2" src="assets/images/lily3.webp" alt="">
+    <button class="seal" id="seal" aria-label="Open the invitation"><img src="assets/images/logo.webp" alt="Ayesha and Faiq monogram"></button>
+  </div>
+</section>
+
+<!-- ============ PETALS + CONFETTI LAYERS ============ -->
+<div id="petals" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="band hero" id="top">
+  <div class="wrap">
+    <img class="bism" src="assets/images/bism.webp" alt="Bismillah ir-Rahman ir-Rahim">
+    <p class="fam">Together with their families</p>
+    <div class="emblem">
+      <img class="lily h1" src="assets/images/lily1.webp" alt="">
+      <img class="lily h2" src="assets/images/lily2.webp" alt="">
+      <img class="lg" src="assets/images/logo.webp" alt="Ayesha and Faiq monogram">
+    </div>
+    <h1 class="names">Ayesha Salman<em>&amp;</em>Faiq Ahmed</h1>
+    <p class="tag">are getting engaged!</p>
+    <p class="lede">Two families, one ring, and a dangerously large amount of mithai.</p>
+    <a class="scroll-cue" href="#date">Scroll for the secret<i></i></a>
+  </div>
+</section>
+
+<!-- ============ DATE REVEAL (SCRATCH CARD) ============ -->
+<section class="band" id="date">
+  <div class="wrap card" style="position:relative;z-index:1">
+    <h2>Save the date</h2>
+    <p class="lede">We could just tell you the date… but where's the fun in that?</p>
+    <div class="scratch" aria-live="polite">
+      <div><div class="dt-day">Friday</div><div class="dt-num">25</div><div class="dt-my">December 2026</div></div>
+      <canvas id="foil" aria-label="Scratch the lilac foil to reveal the date"></canvas>
+    </div>
+    <div class="after">
+      <div id="before"><button class="linkbtn" id="cheat">Too excited to scratch? Just show me</button></div>
+      <div id="revealed" class="hidden">
+        <p>Cancel your plans. Yes, even those ones.</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ayesha%20%26%20Faiq%27s%20Engagement&amp;dates=20261225T150000Z/20261225T170000Z&amp;location=Cottage%20Marquee%2C%20Daewoo%20Road&amp;details=Come%20celebrate%20Ayesha%20Salman%20%26%20Faiq%20Ahmed%27s%20engagement!">Add to Google Calendar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COUNTDOWN ============ -->
+<section class="band cd-band">
+  <div class="wrap">
+    <h2>The countdown is on</h2>
+    <p class="lede">Every second brings the ring a little closer.</p>
+    <div class="cd" id="cd">
+      <div><b id="cdD">--</b><span>days</span></div>
+      <div><b id="cdH">--</b><span>hours</span></div>
+      <div><b id="cdM">--</b><span>minutes</span></div>
+      <div><b id="cdS">--</b><span>seconds</span></div>
+    </div>
+    <p class="cd-note" id="cdNote">…until two hearts make it official.</p>
+  </div>
+</section>
+
+<!-- ============ RELATIONSHIP STATUS ============ -->
+<section class="band">
+  <div class="wrap">
+    <h2>Relationship status: <span class="script" style="color:var(--lilac2)">updating…</span></h2>
+    <p class="lede">Please do not refresh your feelings. Upgrade in progress.</p>
+    <ul class="st" id="status"></ul>
+  </div>
+</section>
+
+<!-- ============ PREDICTIONS (flip cards) ============ -->
+<section class="band pr-band">
+  <img class="corner" src="assets/images/lily3.webp" alt="" style="left:-50px;top:-40px;transform:rotate(30deg);opacity:.6">
+  <div class="wrap" style="max-width:900px;position:relative;z-index:1">
+    <h2>Engagement predictions</h2>
+    <p class="lede">Tap a card to see what the stars foresee.</p>
+    <div class="pr" id="pred"></div>
+  </div>
+</section>
+
+<!-- ============ DETAILS ============ -->
+<section class="band" id="details" style="overflow:hidden">
+  <img class="corner" src="assets/images/lily2.webp" alt="" style="right:-30px;top:10px;transform:rotate(-20deg)">
+  <div class="wrap card" style="position:relative;z-index:1">
+    <h2>The details</h2>
+    <p class="lede">Everything you need, minus the drama.</p>
+    <dl class="dl">
+      <div><dt>When</dt><dd>Friday, 25 December 2026</dd></div>
+      <div><dt>Time</dt><dd>8:00 pm – 10:00 pm<small>Arrive on time, the ring won't wait!</small></dd></div>
+      <div><dt>Where</dt><dd>Cottage Marquee<small>Daewoo Road</small><a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cottage%20Marquee%20Daewoo%20Road">Open in Google Maps</a></dd></div>
+      <div><dt>Dress code</dt><dd>Pastel colours<small>Think soft lilac, blush, mint, powder blue, anything that looks like a sweet dream.</small></dd></div>
+      <div><dt>Food</dt><dd>Yes. A lot.<small>Please arrive hungry, leave happy.</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ SWEET NOTE ============ -->
+<section class="band" id="note" style="background:linear-gradient(#fcfaff,#f1eafa);overflow:hidden">
+  <img class="corner" src="assets/images/lily1.webp" alt="" style="left:-50px;bottom:-40px;transform:rotate(25deg);opacity:.6">
+  <div class="wrap" style="position:relative;z-index:1">
+    <h2>Leave a sweet note</h2>
+    <p class="lede">A dua, a wish, a memory. Ayesha &amp; Faiq will read every word.</p>
+    <form class="note" id="noteForm">
+      <label>Your name<input type="text" id="nName" autocomplete="name" placeholder="e.g. Sara Khan"></label>
+      <label>Your note<textarea id="nText" placeholder="Mubarak ho! Wishing you both a lifetime of…"></textarea></label>
+      <div class="acts"><a class="btn" id="mailBtn" href="#">Send by email</a><button type="button" class="btn ghost" id="copyBtn">Copy my note</button></div>
+      <p class="fine" id="noteMsg">Opens your email app, addressed to <b>ayeshasalman899@gmail.com</b> and <b>faiqahmed@gmail.com</b>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <img src="assets/images/logo.webp" alt="" style="width:96px;border-radius:50%;margin-bottom:14px">
+  <p class="script">Ayesha &amp; Faiq</p>
+  <p>Your presence and duas are the only gifts we need.</p>
+  <svg aria-hidden="true"><use href="#heart"/></svg>
+  <small>Made with love, chai, and roughly 400 family-group messages.</small>
+</footer>
+</main>
+<audio id="song" src="assets/music/manKiLagan.mp3" loop preload="auto"></audio>
+<button id="musicBtn" hidden aria-label="Play music"><svg class="pl" viewBox="0 0 24 24"><path d="M12 3v10.6A4 4 0 1 0 14 17V7h4V3h-6Z"/></svg><svg class="pa" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+<script src="js/main.js"></script>
+</body>
+</html>
