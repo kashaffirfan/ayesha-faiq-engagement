@@ -104,7 +104,7 @@ stObs.observe(st);
 const preds=[
   'Faiq will check his pocket for the ring at least 17 times.',
   'Ayesha will look stunning. Not a prediction \u2014 a fact.',
-  'Ayesha\u2019s side vs Faiq\u2019s side dance-off. Both will claim victory.',
+  'Faiq\u2019s side vs Ayesha\u2019s side dance-off. Both will claim victory.',
   'Someone will cry happy tears. It might be Faiq.',
   'The mithai will disappear faster than the guests arrive.',
   'Two smiles so big, the photographer won\u2019t need to say \u201ccheese\u201d.'
@@ -113,27 +113,6 @@ const lilies=['lily1','lily2','lily3'];
 const pr=$('pred');
 pr.innerHTML=preds.map((t,i)=>`<button class="fc" aria-pressed="false"><span class="in"><span class="fa"><img src="assets/images/${lilies[i%3]}.webp" alt=""><b>Prediction ${i+1}</b><span>tap to reveal</span></span><span class="bk">${t}</span></span></button>`).join('');
 pr.addEventListener('click',e=>{const c=e.target.closest('.fc');if(!c)return;const on=c.classList.toggle('on');c.setAttribute('aria-pressed',on);if(on){const r=c.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,24)}});
-
-/* ---------- Sweet note ---------- */
-function body(){const n=$('nName').value.trim(),t=$('nText').value.trim();return t+(n?`\n\n\u2014 ${n}`:'')}
-const TO='ayeshasalman899@gmail.com,faiqahmed@gmail.com';
-$('noteForm').addEventListener('submit',async e=>{
-  e.preventDefault();
-  const msg=$('noteMsg'),btn=$('sendBtn'),name=$('nName').value.trim(),text=$('nText').value.trim();
-  if(!text){msg.textContent='Write a little something first \u2014 even one line makes their day.';$('nText').focus();return}
-  btn.disabled=true;btn.textContent='Sending\u2026';
-  try{
-    const r=await fetch('/api/note',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,message:text,website:$('nWeb').value})});
-    if(!r.ok)throw 0;
-    msg.textContent='Sent! Ayesha & Faiq will love it \u2665';$('nText').value='';btn.textContent='Sent';
-    burst(innerWidth/2,innerHeight*.6,60);
-  }catch(_){
-    btn.disabled=false;btn.textContent='Send note';
-    const href=`mailto:${TO}?subject=${encodeURIComponent('A sweet note for Ayesha & Faiq'+(name?' from '+name:''))}&body=${encodeURIComponent(body())}`;
-    msg.innerHTML=`Hmm, that didn\u2019t go through. <a href="${href}">Send it from your email app instead</a>.`;
-  }
-});
-$('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(body());$('noteMsg').textContent='Copied!'}catch(_){$('noteMsg').textContent='Couldn\u2019t copy here \u2014 please select and copy your note.'}});
 
 /* ---------- Music ---------- */
 const song=$('song'),mb=$('musicBtn');
