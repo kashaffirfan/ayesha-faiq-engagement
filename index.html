@@ -7,6 +7,12 @@
 <meta name="description" content="Ayesha Salman & Faiq Ahmed are getting engaged — Friday, 25 December 2026. Tap to open your invitation.">
 <meta property="og:title" content="Ayesha & Faiq — Engagement Invitation">
 <meta property="og:description" content="You're invited! Tap to open.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://raw.githubusercontent.com/kashaffirfan/ayesha-faiq-engagement/main/assets/images/logo.webp">
+<meta property="og:image:alt" content="Ayesha and Faiq's engagement logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/kashaffirfan/ayesha-faiq-engagement/main/assets/images/logo.webp">
+<meta name="twitter:image:alt" content="Ayesha and Faiq's engagement logo">
 <meta name="theme-color" content="#c9b5e8">
 <link rel="icon" type="image/webp" href="assets/images/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -169,11 +175,13 @@
   <div class="wrap" style="position:relative;z-index:1">
     <h2>Leave a sweet note</h2>
     <p class="lede">A dua, a wish, a memory. Ayesha &amp; Faiq will read every word.</p>
-    <form class="note" id="noteForm">
-      <label>Your name<input type="text" id="nName" autocomplete="name" placeholder="e.g. Sara Khan"></label>
-      <label>Your note<textarea id="nText" placeholder="Mubarak ho! Wishing you both a lifetime of…"></textarea></label>
-      <div class="acts"><a class="btn" id="mailBtn" href="#">Send by email</a><button type="button" class="btn ghost" id="copyBtn">Copy my note</button></div>
-      <p class="fine" id="noteMsg">Opens your email app, addressed to <b>ayeshasalman899@gmail.com</b> and <b>faiqahmed@gmail.com</b>.</p>
+    <form class="note" id="noteForm" action="https://formsubmit.co/ayeshasalman899@gmail.com" method="POST">
+      <input type="hidden" name="_cc" value="faiqahmed@gmail.com">
+      <input type="hidden" name="_subject" value="A sweet note for Ayesha &amp; Faiq">
+      <label>Your name<input type="text" id="nName" name="name" autocomplete="name" placeholder="e.g. Sara Khan"></label>
+      <label>Your note<textarea id="nText" name="message" placeholder="Mubarak ho! Wishing you both a lifetime of…" required></textarea></label>
+      <div class="acts"><button type="submit" class="btn">Send note</button><button type="button" class="btn ghost" id="copyBtn">Copy my note</button></div>
+      <p class="fine" id="noteMsg">Your note will be emailed to Ayesha and Faiq. FormSubmit may request a one-time recipient confirmation for the first note.</p>
     </form>
   </div>
 </section>

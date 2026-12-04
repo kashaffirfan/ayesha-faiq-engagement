@@ -115,14 +115,8 @@ pr.innerHTML=preds.map((t,i)=>`<button class="fc" aria-pressed="false"><span cla
 pr.addEventListener('click',e=>{const c=e.target.closest('.fc');if(!c)return;const on=c.classList.toggle('on');c.setAttribute('aria-pressed',on);if(on){const r=c.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,24)}});
 
 /* ---------- Sweet note ---------- */
-const TO='ayeshasalman899@gmail.com,faiqahmed@gmail.com';
 function body(){const n=$('nName').value.trim(),t=$('nText').value.trim();return t+(n?`\n\n\u2014 ${n}`:'')}
-function updNote(){const n=$('nName').value.trim();$('mailBtn').href=`mailto:${TO}?subject=${encodeURIComponent('A sweet note for Ayesha & Faiq'+(n?' from '+n:''))}&body=${encodeURIComponent(body())}`}
-$('noteForm').addEventListener('input',updNote);
-$('noteForm').addEventListener('submit',e=>e.preventDefault());
-$('mailBtn').addEventListener('click',e=>{if(!$('nText').value.trim()){e.preventDefault();$('noteMsg').textContent='Write a little something first \u2014 even one line makes their day.';$('nText').focus()}else{burst(innerWidth/2,innerHeight*.6,60)}});
-$('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(body());$('noteMsg').innerHTML='Copied! Paste it into an email to <b>ayeshasalman899@gmail.com</b> and <b>faiqahmed@gmail.com</b>.'}catch(_){$('noteMsg').textContent='Couldn\u2019t copy here \u2014 please use the email button.'}});
-updNote();
+$('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(body());$('noteMsg').textContent='Copied!'}catch(_){$('noteMsg').textContent='Couldn\u2019t copy here \u2014 please select and copy your note.'}});
 
 /* ---------- Music ---------- */
 const song=$('song'),mb=$('musicBtn');

@@ -19,15 +19,19 @@ ayesha-faiq-engagement/
     │   ├── lily2.webp
     │   └── lily3.webp
     └── music/
-        └── man-ki-lagan.mp3   ← add this yourself
+        └── manKiLagan.mp3     ← invitation background music
 ```
 
 ## Deploy on Vercel
 
-1. Add `man-ki-lagan.mp3` to `assets/music/`.
+1. The invitation music is already in `assets/music/manKiLagan.mp3`.
 2. Push this folder to a GitHub repo (or drag the folder into vercel.com/new).
 3. Framework preset: **Other**. Build command: none. Output directory: `./` (root).
 4. Deploy. Done.
+
+## Guest notes
+
+Guest notes are submitted through FormSubmit to Ayesha, with Faiq copied. On the first submission, FormSubmit may ask the recipients to confirm the email address before delivering notes.
 
 ## Test locally
 
