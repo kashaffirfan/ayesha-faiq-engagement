@@ -74,7 +74,9 @@ main{position:relative;z-index:2}
 .emblem .h2{right:-38%;top:-12%;transform:rotate(150deg);width:52%}
 .names{font:400 clamp(48px,13vw,84px)/1 "Pinyon Script",cursive;margin:40px 0 4px;color:var(--plum)}
 .names em{display:block;font:italic 400 clamp(22px,5vw,30px)/1.4 "Cormorant Garamond",serif;color:var(--lilac2);margin:2px 0}
-.tag{font:500 clamp(22px,5vw,28px)/1.2 "Cormorant Garamond",serif;margin:16px 0 6px}
+.tag{font:500 clamp(22px,5vw,28px)/1.2 "Cormorant Garamond",serif;margin:16px 0 6px;display:flex;align-items:center;justify-content:center;gap:10px}
+.ring-mark{width:25px;height:25px;flex:none;color:var(--gold)}
+.ring-mark:last-child{transform:scaleX(-1)}
 .scroll-cue{margin-top:28px;font-size:14px;color:var(--soft);display:inline-flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none}
 .scroll-cue i{width:1px;height:34px;background:linear-gradient(var(--lilac2),transparent);animation:cue 1.8s ease-in-out infinite}
 @keyframes cue{50%{transform:translateY(8px)}}
